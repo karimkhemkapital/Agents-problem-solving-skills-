@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "introspection-180"
+version = "1.0.0"
+description = "Stop repeated failures, change the underlying strategy and validate the result."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+introspection-180 = "introspection_180.__main__:main"
+
+[tool.setuptools]
+packages = ["introspection_180"]
+
+[tool.setuptools.package-data]
+introspection_180 = ["example.json", "plugin.yaml"]
+
+[tool.ruff]
+line-length = 100

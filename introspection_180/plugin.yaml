@@ -1,0 +1,6 @@
+name: introspection-180
+version: 1.0.0
+kind: standalone
+description: "Pause after two failures, reverse the strategy and verify the result before recall."
+author: karimkhemkapital
+
